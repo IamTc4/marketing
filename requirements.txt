@@ -5,3 +5,8 @@ langchain-openai
 tavily-python
 pydantic
 python-dotenv
+playwright
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+langchain-community

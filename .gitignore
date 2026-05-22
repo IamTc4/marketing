@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .env
 fastapi_log.txt
+fastapi_log_2.txt
+hivemind.db
